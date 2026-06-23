@@ -1,0 +1,9 @@
+opencv-python>=4.9.0
+mediapipe==0.10.21  # pinned: 0.10.30+ dropped the legacy `solutions` API this project uses
+ultralytics>=8.1.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+# ^ pulls in CPU-only torch by default. If you have an NVIDIA GPU, reinstall
+# torch/torchvision after this with the matching CUDA index, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu132 --force-reinstall
+# phone_detector.py auto-detects and uses the GPU if torch.cuda.is_available().

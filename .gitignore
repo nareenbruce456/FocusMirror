@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv311/
+*.venv*/
+
+# YOLO model weights -- auto-downloaded by ultralytics on first run
+*.pt
+
+# Session logs -- regenerated each run, may contain personal usage data
+logs/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
